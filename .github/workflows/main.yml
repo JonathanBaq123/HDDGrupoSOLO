@@ -27,3 +27,11 @@ jobs:
           echo "Nombre del repositorio: ${{ github.repository }}"
           echo "Dueño del repositorio: ${{ github.repository_owner }}"
           echo "Rama principal: ${{ github.ref_name }}"
+      - name: Con Despedida
+        if: env.MOSTRAR_DESPEDIDA == 'true'
+        run: |
+         echo "Hasta pronto equipo de $GRUPO!"
+      - name: Sin despedida
+        if: env.MOSTRAR_DESPEDIDA == 'false'
+        run: |
+         echo "No se muestra despedida"
