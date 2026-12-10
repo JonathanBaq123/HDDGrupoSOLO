@@ -4,16 +4,3 @@ on:
     push:
       branches:
         - main
-        
-env:
-  GRUPO: "HDDGrupoSOLO"
-  CURSO: "Herramientas de Desarrollo"
-  MOSTRAR_DESPEDIDA: "true"
-        
-jobs:
-    ejecucion:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Verificacion de activacion
-          run: 
-                echo "Hola equipo $GRUPO, saludo desde Github Actions"
