@@ -1,1 +1,13 @@
 name: HDDGrupoSOLO
+
+on:
+    push:
+      branches:
+        - main
+        
+jobs:
+    ejecucion:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Verificacion de activacion
+          run: echo "Workflow activado por push en main"
