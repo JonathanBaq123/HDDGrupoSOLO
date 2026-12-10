@@ -16,4 +16,4 @@ jobs:
       steps:
         - name: Verificacion de activacion
           run: 
-                echo "Hola equipo HDDGrupoSOLO, saludo desde Github Actions"
+                echo "Hola equipo $GRUPO, saludo desde Github Actions"
