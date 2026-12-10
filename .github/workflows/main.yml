@@ -5,9 +5,15 @@ on:
       branches:
         - main
         
+env:
+  GRUPO: "HDDGrupoSOLO"
+  CURSO: "Herramientas de Desarrollo"
+  MOSTRAR_DESPEDIDA: "true"
+        
 jobs:
     ejecucion:
       runs-on: ubuntu-latest
       steps:
         - name: Verificacion de activacion
-          run: echo "Workflow activado por push en main"
+          run: 
+                echo "Hola equipo HDDGrupoSOLO, saludo desde Github Actions"
